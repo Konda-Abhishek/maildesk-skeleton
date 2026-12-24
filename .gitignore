@@ -1,0 +1,31 @@
+# Build output
+target/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# Local config and secrets
+.env
+*.env
+!.env.example
+*.pem
+*.p12
+
+# Logs
+*.log
+logs/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Postgres data if a local volume is ever mounted into the tree
+pgdata/
